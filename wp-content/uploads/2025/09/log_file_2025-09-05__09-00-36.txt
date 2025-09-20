@@ -1,0 +1,14 @@
+
+---Downloaded files---
+The import files for: Home 1 were successfully downloaded!
+Initial max execution time = 36000
+Files info:
+Site URL = http://localhost/konst
+Data file = D:\Kushal\laragon\www\konst\wp-content\plugins\konstruktic-core/dummy-data/content.xml
+Widget file = not defined!
+Customizer file = not defined!
+Redux files:
+not defined!
+
+---ocdi/after_import---
+
